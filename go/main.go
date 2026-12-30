@@ -8,7 +8,7 @@ import (
 
 func main() {
 	http.HandleFunc("/", func(w http.ResponseWriter, r *http.Request) {
-		fmt.Fprint(w, "<h1>Go</h1><p>net/http</p>")
+		fmt.Fprint(w, "<h1>Go, en aperçu</h1><p>net/http</p>")
 	})
 	http.HandleFunc("/health", func(w http.ResponseWriter, r *http.Request) { fmt.Fprint(w, "ok") })
 	http.HandleFunc("/cpu", func(w http.ResponseWriter, r *http.Request) {
